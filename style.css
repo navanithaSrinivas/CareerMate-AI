@@ -1,0 +1,95 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #080b18;
+    --panel: #11162a;
+    --purple: #8b5cf6;
+    --violet: #a78bfa;
+    --text: #f8fafc;
+    --muted: #a5aec5;
+}
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 15% 5%, #352064 0%, transparent 35%),
+        radial-gradient(ellipse at 90% 80%, #172a58 0%, transparent 35%),
+        var(--bg) !important;
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+}
+
+[data-testid="stSidebar"] {
+    background: rgba(12, 16, 34, 0.96);
+    border-right: 1px solid #292343;
+}
+
+[data-testid="stSidebar"] * {
+    color: var(--text);
+}
+
+h1, h2, h3 {
+    color: white !important;
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+}
+
+p, label, .stMarkdown {
+    color: var(--muted);
+}
+
+.stButton > button {
+    background: linear-gradient(110deg, #7c3aed, #6366f1) !important;
+    color: white !important;
+    border: 1px solid #a78bfa !important;
+    border-radius: 12px !important;
+    padding: 0.65rem 1.3rem !important;
+    font-weight: 700 !important;
+    transition: 0.25s ease;
+    box-shadow: 0 5px 25px #7c3aed35;
+}
+
+.stButton > button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px #8b5cf680;
+}
+
+.stTextInput input,
+.stTextArea textarea {
+    background: #151b32 !important;
+    color: white !important;
+    border: 1px solid #343052 !important;
+    border-radius: 12px !important;
+}
+
+.stSelectbox div[data-baseweb="select"] {
+    background: #151b32 !important;
+    border-radius: 12px !important;
+}
+
+.stFileUploader {
+    background: #151b32;
+    border: 1px dashed #8b5cf6;
+    border-radius: 16px;
+    padding: 18px;
+}
+
+[data-testid="stChatMessage"] {
+    background: #151b32;
+    border: 1px solid #343052;
+    border-radius: 16px;
+    padding: 15px;
+}
+
+[data-testid="stChatInput"] {
+    border: 1px solid #8b5cf6;
+    border-radius: 16px;
+}
+
+hr {
+    border-color: #292343;
+}
+
+.stCaption {
+    color: #929bb5 !important;
+}
